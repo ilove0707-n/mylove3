@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel Bir Dünya ♥ Nur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Arka plan partikül sistemi -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Yıldızlar -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Ana container -->
+    <div class="main-container">
+        <!-- Hoşgeldin ekranı -->
+        <div class="welcome-screen" id="welcomeScreen">
+            <div class="welcome-content">
+                <h1 class="glowing-text">Aşkımm Nur ♥</h1>
+                <p class="subtitle">Sana özel bir şey hazırladım...</p>
+                <button class="magic-button" id="enterBtn">
+                    <span>Başla</span>
+                    <div class="magic-stars">
+                        <span>✨</span>
+                        <span>💫</span>
+                        <span>⭐</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Ana aşk mektubu sahnesi -->
+        <div class="love-scene" id="loveScene">
+            <div class="floating-messages">
+                <div class="message-bubble">Her gün seninle...</div>
+                <div class="message-bubble">Gülüşün beni mutlu ediyor...</div>
+                <div class="message-bubble">Sen benim her şeyimsin...</div>
+            </div>
+
+            <!-- 3D Kalp kutusu -->
+            <div class="heart-box-container">
+                <div class="heart-box" id="heartBox">
+                    <div class="box-lid">
+                        <svg viewBox="0 0 32 29.6" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#ee5a6f;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                            c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="url(#heartGradient)"/>
+                        </svg>
+                    </div>
+                    <div class="box-base"></div>
+                </div>
+
+                <!-- Açılan mektup -->
+                <div class="love-letter" id="loveLetter">
+                    <div class="letter-paper">
+                        <div class="letter-header">
+                            <div class="wax-seal">♥</div>
+                        </div>
+                        <div class="letter-body">
+                            <h1 class="main-title">
+                                <span class="word">Seni</span>
+                                <span class="word">Seviyorum</span>
+                                <span class="heart-pulse">💕</span>
+                            </h1>
+                            <h2 class="name-title">Nur</h2>
+
+                            <div class="love-message">
+                                <p class="reveal-text">Hayatıma renk katan,</p>
+                                <p class="reveal-text">Gülümsememi sağlayan,</p>
+                                <p class="reveal-text">Kalbimi çalan sen...</p>
+                                <p class="reveal-text">Her anımda varsın.</p>
+                            </div>
+
+                            <div class="decorative-hearts">
+                                <span class="float-heart">💗</span>
+                                <span class="float-heart">💖</span>
+                                <span class="float-heart">💝</span>
+                                <span class="float-heart">💘</span>
+                                <span class="float-heart">💞</span>
+                            </div>
+
+                            <div class="signature">
+                                <p>Seni Seviyorum 💜</p>
+                                <div class="signature-line">~</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tıklama talimatı -->
+            <div class="instruction" id="instruction">
+                <span class="pulse-dot"></span> Kalp kutusuna tıkla
+                <span class="pulse-dot"></span>
+            </div>
+        </div>
+
+        <!-- Müzik kontrolü -->
+        <div class="music-control" id="musicControl">
+            <button class="music-btn" id="musicBtn">
+                <span class="music-icon">🎵</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Sihirli ışık efektleri -->
+    <div class="light-rays"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
